@@ -1,0 +1,15 @@
+its a security vulnerability where attackers insert mallicious SQL queries and get access without proper authentication  is known a SQL Injection .
+
+It is caused by using Statement .
+
+1. username admin password: ' or '1' = '1' --
+2. Data extraction: ' UNION select * from users --
+3. Data manipulation : ' DELETE FROM users --
+4. Database Destruction: ' DROP TABLE users --
+
+Prevention techniques:
+1. use PreparedStatements
+2. use Input validation like the passord should be 8 characters without '-' .. etc
+3. least previlege principles {minimum db permissions like only select is allowed not delete or update or insert}
+4. Avoid dynamic queries using Statement
+5. Escape special characters like '' , -- ..etc
