@@ -1,0 +1,4 @@
+1. create a table employees and add 5 inserts using Statement using addBatch .
+2. print only data (5 records) from employee table {manually specify column names} using Statement or PreparedStatement .
+3. add another 5 inserts using PreparedStatement with a loop {must be done with only 1 db call}
+4. display all 10 record with exact column Names (not manual) , also specify number of columns (not manual) .
