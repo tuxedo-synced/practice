@@ -1,0 +1,45 @@
+Servlets and Jsp :
+	
+Web Application: it is a software application runs on web server , displayed using a web browser over internet .
+
+Client Server Architecture: 
+
+1. Presentation Layer - HTML , CSS , React , JS .. etc (frontent) 
+2. Application Layer - (Backend) Logic processing , Handling requests /login -> login page , /register -> register page 
+3. Db Layer - stores data 
+
+Web Browser: is a software used to display web applications .
+Components: 
+	Rendering engine -> html file -> DOM tree -> applies css 
+	JS engine -> to compile Java script code 
+
+
+		HTTP & HTTPS
+Port number:     80  & 443
+
+Web server: 24/7 running computer .
+            ex: FTP 
+
+URL (Uniform Resource Locater):
+format: schema:object-address/path-of-doc
+	schema -> http , https , ftp
+	object-address -> www.flipkart.com
+	path-of-doc -> /login /register /get .. etc
+
+
+HTTP -> GET , POST , PATCH , DELETE . PUT methods
+Http is a stateless protocol
+so to make Http remember your authentication -> Cookie , Session 
+
+Http status code:
+
+2xx -> success
+3xx -> redirection 
+4xx -> client errors (404 -> file not found , 403 -> forbidden)
+5xx -> server error 
+
+
+
+
+
+	
